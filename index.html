@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grace Kabitou Ondongo</title>
+<meta name="description" content="Étudiant en 3e année de licence Ingénierie des réseaux et systèmes, CCNA 1, 2 et 3. Recherche un stage PFE du 1er février au 31 mai 2027.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://zouloupapers.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://zouloupapers.github.io/">
+<meta property="og:title" content="KABITOU ONDONGO Bien De Grace : réseaux, systèmes et sécurité">
+<meta property="og:description" content="Étudiant en L3 Ingénierie des réseaux et systèmes, CCNA 1, 2 et 3. Recherche un stage PFE du 1er février au 31 mai 2027.">
+<meta property="og:image" content="https://zouloupapers.github.io/img/photo.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="theme-color" content="#0d2f57">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a recruiter's first look, calm and precise, with life in the details
+   IDEA a network engineer's equipment label: ID plate on top, then one tab per page like the ports of a switch
+   PICTURE the 4-zone topology with packets travelling WAN > OPNsense > zones, in the zone colours of his own draw.io diagram
+   COLOUR deep blue ground, white pages, a warm orange accent for availability, traffic and calls to action; zone tints for the diagram
+   TYPE Schibsted Grotesk 800 for the name, Schibsted Grotesk for text, system mono for addresses
+   LAYOUT laptop: ID plate band, sticky tab row, one page at a time; phone: photo beside name, compact buttons, 3x2 tabs */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1522);--ink:light-dark(#0f1d2d,#e8eef6);--soft:light-dark(#4d5f74,#9fb2c8);--panel:light-dark(#eef3f9,#13233a);--line:light-dark(#d6e0ec,#22344d);--navy:#0d2f57;--sky:#1f6fb5;--orange:#ee7d30;--wire:light-dark(#8a9bb0,#5f7591);--lan:#2f9e5b;--dmz:#e0821d;--adm:#3b7fd6;--vpn:#8c5bd6;--wan:#d24b4b;--ease:cubic-bezier(.2,.8,.2,1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(26px,4.5vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.08;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.92em}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.86)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:radial-gradient(110% 130% at 100% 0%,rgba(238,125,48,.20),transparent 46%),linear-gradient(160deg,#0f3561 0%,#0b2748 100%);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1.5px);background-size:22px 22px;mask-image:linear-gradient(100deg,transparent 35%,#000 95%);-webkit-mask-image:linear-gradient(100deg,transparent 35%,#000 95%);pointer-events:none}
+.hero .wrap{position:relative}
+.id{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"ph nm" "ph wh" "ph av";column-gap:clamp(18px,4vw,44px);align-items:center}
+.ph{grid-area:ph;width:clamp(112px,20vw,196px);aspect-ratio:382/480;border-radius:18px;overflow:hidden;background:#cfdbe8;box-shadow:0 0 0 4px rgba(255,255,255,.12);animation:pop .7s var(--ease) both}
+.ph img{width:100%;height:100%;object-fit:cover}
+.nm{grid-area:nm;align-self:end;animation:rise .6s .12s var(--ease) both}
+.name{margin:0;font-weight:800;font-size:clamp(28px,6.2vw,62px);line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+.name span{display:block;font-weight:600;color:#d3e2f2}
+.role{margin:10px 0 0;font-size:clamp(16px,2.2vw,21px);color:#e9f1fa}
+.where{grid-area:wh;margin:6px 0 0;color:#b9cde3;font-size:15px;animation:rise .6s .22s var(--ease) both}
+.avail{grid-area:av;justify-self:start;display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:9px 14px 9px 12px;border-radius:999px;background:rgba(238,125,48,.14);border:1px solid rgba(238,125,48,.45);font-weight:600;font-size:15px;line-height:1.3;animation:rise .6s .32s var(--ease) both}
+.led{flex:none;width:10px;height:10px;border-radius:50%;background:var(--orange);animation:blink 2.4s ease-out infinite}
+@keyframes blink{0%{box-shadow:0 0 0 0 rgba(238,125,48,.6)}70%{box-shadow:0 0 0 9px rgba(238,125,48,0)}100%{box-shadow:0 0 0 0 rgba(238,125,48,0)}}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(20px,3vw,30px)}
+.btn{flex:1 1 auto;display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 14px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;transition:background .2s,transform .2s var(--ease)}
+.hero .btn{animation:rise .55s var(--ease) both;animation-delay:calc(.4s + var(--i,0)*.07s)}
+.btn:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.btn svg{flex:none;width:22px;height:22px}
+.btn b{display:block;font-size:15px;font-weight:700;line-height:1.2}
+.btn small{display:block;font-size:13.5px;color:#c6d8ec;overflow-wrap:anywhere;line-height:1.3}
+.btn.main{background:var(--orange);color:#1f0f03;border-color:var(--orange)}
+.btn.main small{color:#5a3414}
+.btn.main:hover{background:#f3934f}
+@media(max-width:600px){
+.id{grid-template-columns:84px minmax(0,1fr);grid-template-areas:"ph nm" "wh wh" "av av";column-gap:16px}
+.ph{width:84px;border-radius:14px}
+.name{font-size:27px}
+.role{font-size:15.5px;margin-top:6px}
+.where{margin-top:14px;font-size:14.5px}
+.avail{font-size:14px}
+.hero .acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.hero .btn.main{grid-column:1/-1}
+.hero .btn:not(.main){flex-direction:column;justify-content:center;gap:5px;min-height:66px;padding:8px 4px;text-align:center}
+.hero .btn:not(.main) small{display:none}
+.hero .btn:not(.main) b{font-size:13.5px}
+}
+</style>
+<header class="band hero">
+ <div class="wrap">
+  <div class="id">
+   <div class="ph"><img src="img/photo.jpg" alt="Photo de Bien De Grace Kabitou Ondongo" width="382" height="480"></div>
+   <div class="nm">
+    <h1 class="name">KABITOU ONDONGO <span>Bien De Grace</span></h1>
+    <p class="role">Étudiant en réseaux, systèmes et sécurité</p>
+   </div>
+   <p class="where">Licence 3 Ingénierie des réseaux et systèmes, Université Centrale, Tunis. Basé à Ariana, Tunisie.</p>
+   <div class="avail"><span class="led" aria-hidden="true"></span>Disponible pour un stage PFE du 1er février au 31 mai 2027</div>
+  </div>
+  <div class="acts">
+   <a class="btn main" style="--i:0" href="contact.vcf" download="KABITOU_ONDONGO_Grace.vcf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M19 8v6M16 11h6"/></svg><span><b>Enregistrer le contact</b><small>Ajouter à mon téléphone</small></span></a>
+   <a class="btn" style="--i:1" href="tel:+21696925828"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><b>Appeler</b><small>+216 96 925 828</small></span></a>
+   <a class="btn" style="--i:2" href="mailto:gracekabitou@gmail.com?subject=Stage%20PFE"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span><b>E-mail</b><small>gracekabitou@gmail.com</small></span></a>
+   <a class="btn" style="--i:3" href="https://www.linkedin.com/in/gracekabitou" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 2H3.6C2.7 2 2 2.7 2 3.6v16.8c0 .9.7 1.6 1.6 1.6h16.8c.9 0 1.6-.7 1.6-1.6V3.6c0-.9-.7-1.6-1.6-1.6zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4V19h-3V9.5h2.9v1.3c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.6 2 3.6 4.6V19z"/></svg><span><b>LinkedIn</b><small>in/gracekabitou</small></span></a>
+   <a class="btn" style="--i:4" href="https://github.com/zouloupapers" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 4.9.4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg><span><b>GitHub</b><small>zouloupapers</small></span></a>
+  </div>
+ </div>
+</header>
+
+<style>
+.tabbar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tabs{position:relative;display:flex;gap:4px;max-width:1180px;margin:0 auto;padding:8px max(5vw,16px)}
+.tab{position:relative;z-index:1;flex:none;appearance:none;border:0;background:none;font:inherit;font-weight:600;font-size:15px;color:var(--soft);padding:9px 16px;min-height:42px;border-radius:999px;cursor:pointer;transition:color .25s}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected=true]{color:#fff}
+.tab:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.ind{position:absolute;z-index:0;left:0;top:0;width:0;height:0;border-radius:999px;background:light-dark(#0d2f57,#1f6fb5);box-shadow:inset 0 -2px 0 var(--orange);transition:transform .4s var(--ease),width .4s var(--ease),height .4s var(--ease);pointer-events:none}
+@media(max-width:600px){.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:8px 12px}.tab{padding:8px 4px;font-size:14px;min-height:40px}}
+</style>
+<div id="anchor"></div>
+<nav class="tabbar" aria-label="Pages de la fiche">
+ <div class="tabs" role="tablist">
+  <span class="ind" aria-hidden="true"></span>
+  <button class="tab" role="tab" data-id="projet" aria-controls="p-projet">Projet phare</button>
+  <button class="tab" role="tab" data-id="profil" aria-controls="p-profil">Profil</button>
+  <button class="tab" role="tab" data-id="competences" aria-controls="p-competences">Compétences</button>
+  <button class="tab" role="tab" data-id="projets" aria-controls="p-projets">Projets</button>
+  <button class="tab" role="tab" data-id="certifications" aria-controls="p-certifications">Certifications</button>
+  <button class="tab" role="tab" data-id="contact" aria-controls="p-contact">Contact</button>
+ </div>
+</nav>
+
+<style>
+.page{min-height:60vh}
+.page.in .rv{animation:rise .55s var(--ease) both;animation-delay:calc(var(--i,0)*.06s)}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:clamp(28px,4vw,44px);padding-top:18px;border-top:1px solid var(--line)}
+.pg{appearance:none;font:inherit;display:inline-flex;flex-direction:column;gap:2px;min-height:52px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;text-align:start;transition:border-color .2s,transform .2s var(--ease)}
+.pg small{font-size:13px;color:var(--soft)}
+.pg b{font-size:15.5px}
+.pg.nx{margin-left:auto;text-align:end}
+.pg:hover{border-color:var(--ink);transform:translateY(-2px)}
+.pg:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.swipe{display:none;text-align:center;font-size:13px;color:var(--soft);margin:10px 0 0}
+@media(max-width:600px){.swipe{display:block}}
+</style>
+<main id="pages">
+
+<style>
+.lead{max-width:62ch;color:var(--soft);margin:0 0 24px;font-size:17px}
+.topo{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,3vw,30px)}
+.node{position:relative;border-radius:14px;padding:12px 16px;text-align:center;line-height:1.35}
+.wan{max-width:340px;margin:0 auto;border:2px solid var(--wan);background:color-mix(in srgb,var(--wan) 9%,var(--bg))}
+.fw{max-width:420px;margin:0 auto;background:light-dark(#0d2f57,#1a4c80);color:#fff;box-shadow:0 6px 0 #071d36;animation:fwhit 3.6s linear infinite}
+@keyframes fwhit{0%,15%{box-shadow:0 6px 0 #071d36,0 0 0 0 rgba(238,125,48,0)}20%{box-shadow:0 6px 0 #071d36,0 0 0 6px rgba(238,125,48,.35)}30%,100%{box-shadow:0 6px 0 #071d36,0 0 0 14px rgba(238,125,48,0)}}
+.node b{display:block;font-size:17px}
+.node small{display:block;font-size:14px;opacity:.85}
+.wire{position:relative;width:2px;height:28px;margin:0 auto;background:var(--wire)}
+.pk{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--orange);box-shadow:0 0 10px var(--orange);opacity:0;pointer-events:none}
+.wire .pk{left:-4px;animation:w1 3.6s linear infinite}
+.wire.last .pk{animation-name:w2}
+@keyframes w1{0%{top:-6px;opacity:0}3%{opacity:1}17%{top:calc(100% - 4px);opacity:1}19%,100%{top:calc(100% - 4px);opacity:0}}
+@keyframes w2{0%,24%{top:-6px;opacity:0}26%{opacity:1}36%{top:calc(100% - 4px);opacity:1}38%,100%{top:calc(100% - 4px);opacity:0}}
+.zones{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px;padding-top:24px}
+.zones>.ln{position:absolute;top:0;left:12.5%;right:12.5%;border-top:2px solid var(--wire)}
+.zones>.vl{position:absolute;top:-30px;left:50%;height:30px;border-left:2px solid var(--wire)}
+.zones>.vl .pk{left:-6px;animation:w2 3.6s linear infinite}
+.zones>.bus{top:-4px;left:50%;margin-left:-5px;animation:busL 3.6s linear infinite}
+.zones>.bus.r{animation-name:busR}
+@keyframes busL{0%,37%{transform:translateX(0);opacity:0}39%{opacity:1}55%{opacity:1}57%,100%{transform:translateX(calc(-1 * var(--half,0px)));opacity:0}}
+@keyframes busR{0%,37%{transform:translateX(0);opacity:0}39%{opacity:1}55%{opacity:1}57%,100%{transform:translateX(var(--half,0px));opacity:0}}
+.zone{position:relative;border-radius:14px;border:2px solid var(--z);background:color-mix(in srgb,var(--z) 8%,var(--bg));padding:12px 14px 14px;transition:transform .25s var(--ease);animation:ping 3.6s linear infinite;animation-delay:calc(var(--k)*.12s)}
+.zone:hover{transform:translateY(-3px)}
+@keyframes ping{0%,58%{box-shadow:0 0 0 0 transparent}64%{box-shadow:0 0 0 5px color-mix(in srgb,var(--z) 35%,transparent)}76%,100%{box-shadow:0 0 0 12px transparent}}
+.zone::before{content:"";position:absolute;top:-26px;left:50%;height:24px;border-left:2px solid var(--wire)}
+.zone.vpn{border-style:dashed}
+.zone h3{margin:0;font-size:17px;color:var(--z);line-height:1.2;display:flex;align-items:center;gap:8px}
+.zone h3 i{width:8px;height:8px;border-radius:50%;background:var(--z);opacity:.35;animation:blink2 3.6s linear infinite;animation-delay:calc(var(--k)*.12s)}
+@keyframes blink2{0%,58%,80%,100%{opacity:.35}62%,74%{opacity:1}}
+.zone .mono{display:block;margin:2px 0 8px;color:var(--soft);white-space:nowrap}
+.zone p{margin:0;font-size:14.5px;line-height:1.4}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:16px 14px;margin-top:20px}
+.fact{border-top:3px solid var(--orange);padding-top:10px}
+.fact b{display:block;font-size:24px;line-height:1.15;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.fact>span{font-size:14.5px;color:var(--soft)}
+.proof{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:center;margin-top:28px}
+.proof figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#111}
+.proof figure img{transition:transform .5s var(--ease)}
+.proof figure:hover img{transform:scale(1.03)}
+.proof figcaption{position:relative;padding:8px 12px;font-size:13.5px;color:#b9cde3;background:#0b1522}
+.proof p{margin:0 0 14px}
+.repo{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 16px;border-radius:12px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;transition:transform .2s var(--ease),background .2s}
+.repo:hover{background:#1a4c80;transform:translateY(-2px)}
+.repo:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.wire.last{display:none}
+@media(max-width:820px){.zones{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0;padding-top:0}.zones>.ln,.zones>.vl,.zones>.bus,.zone::before{display:none}.wire.last{display:block}.proof{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band page" id="p-projet" data-id="projet" role="tabpanel" aria-label="Projet phare">
+ <div class="wrap">
+  <h2 class="rv">Projet phare : une infrastructure réseau sécurisée et supervisée pour PME</h2>
+  <p class="lead rv">Conçue et déployée en binôme sous VMware : un pare-feu OPNsense en refus par défaut cloisonne quatre zones, Suricata détecte les intrusions, WireGuard ouvre un accès distant chiffré et Zabbix centralise la supervision.</p>
+  <div class="topo rv" role="img" aria-label="Schéma : Internet (WAN 192.168.100.10) relié au pare-feu OPNsense avec Suricata, qui dessert quatre zones : LAN 10.10.10.0/24, DMZ 10.10.20.0/24, ADMIN 10.10.30.0/24 et VPN WireGuard 10.10.40.0/24.">
+   <div class="node wan"><b>Internet (WAN)</b><small class="mono">192.168.100.10</small></div>
+   <div class="wire"><span class="pk"></span></div>
+   <div class="node fw"><b>OPNsense</b><small>Pare-feu, NAT, DHCP, DNS · IDS Suricata</small></div>
+   <div class="wire last"><span class="pk"></span></div>
+   <div class="zones" id="zones">
+    <span class="ln"></span><span class="vl"><span class="pk"></span></span><span class="pk bus"></span><span class="pk bus r"></span>
+    <div class="zone" style="--z:var(--lan);--k:0"><h3><i></i>LAN</h3><span class="mono">10.10.10.0/24</span><p>Postes utilisateurs, adressage DHCP</p></div>
+    <div class="zone" style="--z:var(--dmz);--k:1"><h3><i></i>DMZ</h3><span class="mono">10.10.20.0/24</span><p>Serveur web exposé : Apache, OpenSSH</p></div>
+    <div class="zone" style="--z:var(--adm);--k:2"><h3><i></i>ADMIN</h3><span class="mono">10.10.30.0/24</span><p>Supervision Zabbix et journaux rsyslog</p></div>
+    <div class="zone vpn" style="--z:var(--vpn);--k:3"><h3><i></i>VPN</h3><span class="mono">10.10.40.0/24</span><p>Télétravail WireGuard, UDP 51820</p></div>
+   </div>
+  </div>
+  <div class="facts">
+   <div class="fact rv"><b><span class="count" data-to="16">16</span> règles</b><span>de filtrage entre zones, refus par défaut</span></div>
+   <div class="fact rv"><b><span class="count" data-to="2070">2 070</span> signatures</b><span>ET Open dans Suricata, plus 2 règles écrites à la main</span></div>
+   <div class="fact rv"><b><span class="count" data-to="8">8</span> tests sur 8</b><span>validés, captures à l'appui dans le rapport</span></div>
+   <div class="fact rv"><b>Incident simulé</b><span>scan et force brute, MITRE ATT&amp;CK T1046 et T1110</span></div>
+  </div>
+  <div class="proof">
+   <figure class="rv"><img src="img/topologie.jpg" alt="Topologie détaillée du projet réalisée sous draw.io" width="780" height="522" loading="lazy"><figcaption>Topologie détaillée du laboratoire (draw.io)</figcaption></figure>
+   <div class="rv">
+    <p>Le dépôt GitHub contient le rapport complet : plan d'adressage, règles du pare-feu, captures de chaque test et diaporama de soutenance.</p>
+    <a class="repo" href="https://github.com/zouloupapers/lab-securite-reseaux" target="_blank" rel="noopener">Voir le projet sur GitHub</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(22px,4vw,56px)}
+.two p{margin:0 0 12px;max-width:65ch}
+.edu{list-style:none;margin:0;padding:0}
+.edu li{padding:12px 0;border-bottom:1px solid var(--line)}
+.edu li:first-child{padding-top:0}
+.edu b{display:block}
+.edu span{color:var(--soft);font-size:15px}
+.edu .yr{white-space:nowrap;font-weight:600;color:var(--ink)}
+h3.sm{font-size:17px;margin:0 0 10px}
+.ccna{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.ccna span{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;background:var(--panel);font-weight:600;font-size:14.5px}
+.ccna i{width:9px;height:9px;border-radius:50%;background:var(--orange)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band page" id="p-profil" data-id="profil" role="tabpanel" aria-label="Profil">
+ <div class="wrap two">
+  <div>
+   <h2 class="rv">Profil</h2>
+   <p class="rv">Étudiant en 3<sup>e</sup> année de licence Ingénierie des réseaux et systèmes à l'Université Centrale (Tunis), j'ai terminé les trois cours Cisco NetAcad CCNA : Introduction to Networks, Switching, Routing and Wireless Essentials, puis Enterprise Networking, Security and Automation.</p>
+   <p class="rv">En projets et en TP, j'ai conçu et sécurisé des réseaux d'entreprise (VLAN, OSPF, ACL, NAT, pare-feu, VPN), administré Linux et Windows Server et supervisé des infrastructures avec Zabbix et OpManager. Je documente chaque travail sur GitHub, captures et configurations à l'appui.</p>
+   <div class="ccna rv"><span><i></i>CCNA 1</span><span><i></i>CCNA 2</span><span><i></i>CCNA 3</span><span><i></i>Python 1 et 2</span></div>
+  </div>
+  <div>
+   <h3 class="sm rv">Formation</h3>
+   <ul class="edu">
+    <li class="rv"><b>Licence en Ingénierie des réseaux et systèmes</b><span>Université Centrale, Tunis · <span class="yr">2024 – 2027</span></span></li>
+    <li class="rv"><b>Baccalauréat scientifique</b><span>Lycée de la Révolution · <span class="yr">2021 – 2022</span></span></li>
+   </ul>
+   <h3 class="sm rv" style="margin-top:20px">Langues</h3>
+   <ul class="edu">
+    <li class="rv"><b>Français</b><span>Courant</span></li>
+    <li class="rv"><b>Anglais</b><span>Niveau A2</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<style>
+.skills{columns:3 260px;column-gap:14px}
+.sk{break-inside:avoid;margin-bottom:14px;border:1px solid var(--line);border-radius:16px;padding:16px 16px 18px;transition:transform .25s var(--ease),border-color .25s}
+.sk:hover{transform:translateY(-3px);border-color:var(--z)}
+.sk h3{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:18px}
+.sk h3 i{width:12px;height:12px;border-radius:3px;background:var(--z)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{padding:5px 10px;border-radius:8px;background:var(--panel);font-size:14.5px;line-height:1.3;transition:background .2s,color .2s}
+.chips span:hover{background:var(--z);color:#fff}
+.page.in .chips span{animation:pop .4s var(--ease) both;animation-delay:calc(.15s + var(--j,0)*.025s)}
+</style>
+<section class="band page" id="p-competences" data-id="competences" role="tabpanel" aria-label="Compétences">
+ <div class="wrap">
+  <h2 class="rv">Compétences techniques</h2>
+  <div class="skills" id="skills"></div>
+ </div>
+</section>
+
+<style>
+.plist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,4vw,48px)}
+.plist li{padding:16px 0;border-top:1px solid var(--line)}
+.plist b{display:block;font-size:17px;line-height:1.3}
+.plist .tool{display:block;color:var(--soft);font-size:14.5px;margin:2px 0 6px}
+.plist p{margin:0;font-size:15.5px}
+.plist a{display:inline-block;margin-top:6px;font-weight:600;font-size:15px;color:var(--ink);text-underline-offset:3px;overflow-wrap:anywhere}
+@media(max-width:760px){.plist{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band page" id="p-projets" data-id="projets" role="tabpanel" aria-label="Projets">
+ <div class="wrap">
+  <h2 class="rv">Autres projets académiques</h2>
+  <ul class="plist" id="plist"></ul>
+ </div>
+</section>
+
+<style>
+.certs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.certs li{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;padding:14px 16px;border:1px solid var(--line);border-radius:14px;transition:transform .25s var(--ease),border-color .25s}
+.certs li:hover{transform:translateY(-3px);border-color:var(--c)}
+.seal{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;background:var(--c)}
+.page.in .seal{animation:flip .7s var(--ease) both;animation-delay:calc(.2s + var(--i,0)*.08s)}
+@keyframes flip{from{transform:rotateY(90deg) scale(.7);opacity:0}to{transform:none;opacity:1}}
+.certs b{display:block;line-height:1.3}
+.certs span{color:var(--soft);font-size:14.5px}
+.certs span.seal{color:#fff}
+.certs span.new{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--orange);color:#2a1302;font-size:12.5px;font-weight:700;vertical-align:2px;animation:shine 2.4s ease-in-out infinite}
+@keyframes shine{0%,100%{box-shadow:0 0 0 0 rgba(238,125,48,.5)}50%{box-shadow:0 0 0 6px rgba(238,125,48,0)}}
+</style>
+<section class="band page" id="p-certifications" data-id="certifications" role="tabpanel" aria-label="Certifications">
+ <div class="wrap">
+  <h2 class="rv">Certifications</h2>
+  <ul class="certs" id="certs"></ul>
+ </div>
+</section>
+
+<style>
+.cpage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,4vw,48px);align-items:start}
+.cpage p{margin:0 0 14px;color:var(--soft);max-width:52ch}
+.clist{display:grid;gap:10px}
+.cl{display:flex;align-items:center;gap:14px;min-height:60px;padding:12px 16px;border-radius:14px;border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .2s var(--ease),border-color .2s}
+.cl:hover{transform:translateX(4px);border-color:var(--sky)}
+.cl:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.cl svg{flex:none;width:22px;height:22px}
+.cl b{display:block;font-size:15.5px;line-height:1.2}
+.cl small{display:block;color:var(--soft);font-size:14px;overflow-wrap:anywhere}
+.cl.main{background:light-dark(#0d2f57,#1a4c80);border-color:transparent;color:#fff}
+.cl.main small{color:#cddcee}
+@media(max-width:760px){.cpage{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band page" id="p-contact" data-id="contact" role="tabpanel" aria-label="Contact">
+ <div class="wrap cpage">
+  <div>
+   <h2 class="rv">Me contacter</h2>
+   <p class="rv">Je réponds rapidement par e-mail ou par téléphone pour un entretien, en présentiel à Tunis ou en visio.</p>
+   <p class="rv">Disponible pour un stage de fin d'études du 1<sup>er</sup> février au 31 mai 2027.</p>
+  </div>
+  <div class="clist">
+   <a class="cl main rv" href="mailto:gracekabitou@gmail.com?subject=Stage%20PFE"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span><b>Écrire un e-mail</b><small>gracekabitou@gmail.com</small></span></a>
+   <a class="cl rv" href="tel:+21696925828"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><b>Appeler</b><small>+216 96 925 828</small></span></a>
+   <a class="cl rv" href="contact.vcf" download="KABITOU_ONDONGO_Grace.vcf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M19 8v6M16 11h6"/></svg><span><b>Enregistrer le contact</b><small>Fiche vCard (.vcf) pour le répertoire</small></span></a>
+   <a class="cl rv" href="https://www.linkedin.com/in/gracekabitou" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 2H3.6C2.7 2 2 2.7 2 3.6v16.8c0 .9.7 1.6 1.6 1.6h16.8c.9 0 1.6-.7 1.6-1.6V3.6c0-.9-.7-1.6-1.6-1.6zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4V19h-3V9.5h2.9v1.3c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.6 2 3.6 4.6V19z"/></svg><span><b>LinkedIn</b><small>linkedin.com/in/gracekabitou</small></span></a>
+   <a class="cl rv" href="https://github.com/zouloupapers" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 4.9.4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg><span><b>GitHub</b><small>github.com/zouloupapers</small></span></a>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<style>
+.slim{padding:18px max(5vw,16px) 28px;color:var(--soft);font-size:13.5px;text-align:center;border-top:1px solid var(--line)}
+</style>
+<footer class="slim">Fiche mise à jour en décembre 2026.</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const skills=[
+ ['Réseaux','var(--lan)',['Cisco IOS','VLAN','Trunk 802.1Q','Routage inter-VLAN','EtherChannel','Routage statique','RIP','OSPFv2','ACL','NAT/PAT','DHCP','DNS','Sécurisation des commutateurs','Dépannage']],
+ ['Sécurité','var(--wan)',['Pare-feu OPNsense','IDS Suricata','VPN WireGuard','ACL','SSH','AAA','Wireshark','nmap']],
+ ['Supervision','var(--dmz)',['Zabbix','rsyslog','ManageEngine OpManager','Alertes','Journaux centralisés']],
+ ['Systèmes','var(--adm)',['Linux Ubuntu','Utilisateurs et permissions','Services réseau','GParted','Windows Server','Active Directory','Kerberos']],
+ ['Outils','var(--vpn)',['Cisco Packet Tracer','Huawei eNSP','VMware','VirtualBox','Python','PostgreSQL (pgAdmin 4)']]
+];
+document.getElementById('skills').innerHTML=skills.map(([t,c,l],n)=>`<div class="sk rv" style="--z:${c};--i:${n+1}"><h3><i></i>${esc(t)}</h3><div class="chips">${l.map((x,j)=>`<span style="--j:${j}">${esc(x)}</span>`).join('')}</div></div>`).join('');
+const projects=[
+ ['7 TP Cisco documentés','Cisco Packet Tracer, Wireshark','Routage statique, RIP, OSPF (configuration de base et zone unique), ACL IPv4 étendues, NAT/PAT et analyse du trafic DNS, avec rapports et configurations.','https://github.com/zouloupapers/tp-reseaux-cisco','github.com/zouloupapers/tp-reseaux-cisco'],
+ ['Réseau d’entreprise segmenté et sécurisé','Cisco Packet Tracer','VLAN et trunks, routage inter-VLAN, EtherChannel, DHCP, DNS, filtrage par ACL, sécurisation des ports et diagnostic de pannes.'],
+ ['Authentification centralisée','Windows Server, Active Directory, Kerberos','Déploiement d’un domaine, gestion des utilisateurs, des groupes et des droits d’accès.'],
+ ['Supervision d’un parc réseau','ManageEngine OpManager','Supervision centralisée des équipements et surveillance à distance.'],
+ ['Réseau 4G LTE','Cisco Packet Tracer','Conception et simulation d’un réseau LTE (terminaux, eNodeB, cœur EPC), mesures de latence et de pertes.'],
+ ['Audit de sécurité d’une application web','Ubuntu, LAMP','Recensement de 5 vulnérabilités, démonstration d’une faille XSS stockée et mise en place des corrections.']
+];
+document.getElementById('plist').innerHTML=projects.map(([t,tool,d,u,ul],n)=>`<li class="rv" style="--i:${n+1}"><b>${esc(t)}</b><span class="tool">${esc(tool)}</span><p>${esc(d)}</p>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(ul)}</a>`:''}</li>`).join('');
+const certs=[
+ ['C1','#1b6fb3','Cisco NetAcad · CCNA 1','Introduction to Networks'],
+ ['C2','#1b6fb3','Cisco NetAcad · CCNA 2','Switching, Routing and Wireless Essentials'],
+ ['C3','#1b6fb3','Cisco NetAcad · CCNA 3','Enterprise Networking, Security and Automation, terminé en décembre 2026'],
+ ['Py1','#c9621c','Cisco NetAcad · Essentiels de Python 1','Bases de la programmation en Python'],
+ ['Py2','#c9621c','Cisco NetAcad · Essentiels de Python 2','Modules et paquets, exceptions, programmation orientée objet, fichiers'],
+ ['H','#4f6a88','Honoris United Universities','21st Century Skills, ODD (SDGs), Initiation au développement web']
+];
+document.getElementById('certs').innerHTML=certs.map(([s,c,t,d,nw],n)=>`<li class="rv" style="--c:${c};--i:${n+1}"><span class="seal" style="--i:${n}">${esc(s)}</span><div><b>${esc(t)}${nw?'<span class="new">Nouveau</span>':''}</b><span>${esc(d)}</span></div></li>`).join('');
+
+const pages=[...document.querySelectorAll('.page')];
+const tabs=[...document.querySelectorAll('.tab')];
+const ids=pages.map(p=>p.dataset.id);
+const names=Object.fromEntries(tabs.map(t=>[t.dataset.id,t.textContent]));
+const ind=document.querySelector('.ind');
+const anchor=document.getElementById('anchor');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cur=null;
+
+pages.forEach((p,n)=>{
+ p.querySelectorAll('.rv').forEach((el,k)=>{if(!el.style.getPropertyValue('--i'))el.style.setProperty('--i',k)});
+ const prev=ids[n-1],next=ids[n+1];
+ const nav=document.createElement('div');nav.className='wrap';
+ nav.innerHTML=`<div class="pager">${prev?`<button class="pg" data-go="${prev}"><small>← Précédent</small><b>${esc(names[prev])}</b></button>`:''}${next?`<button class="pg nx" data-go="${next}"><small>Suivant →</small><b>${esc(names[next])}</b></button>`:''}</div><p class="swipe">Glissez à gauche ou à droite pour changer de page</p>`;
+ p.appendChild(nav);
+});
+
+const moveInd=()=>{
+ const t=tabs.find(x=>x.dataset.id===cur);if(!t)return;
+ ind.style.width=t.offsetWidth+'px';ind.style.height=t.offsetHeight+'px';
+ ind.style.transform=`translate(${t.offsetLeft}px,${t.offsetTop}px)`;
+};
+
+const counters=p=>p.querySelectorAll('.count').forEach(el=>{
+ const to=+el.dataset.to,fmt=v=>v.toLocaleString('fr-FR');
+ if(reduce){el.textContent=fmt(to);return}
+ const t0=performance.now(),dur=1100;
+ const step=now=>{const k=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round(to*e));if(k<1)requestAnimationFrame(step)};
+ requestAnimationFrame(step);
+});
+
+const zones=document.getElementById('zones');
+const sizeBus=()=>{zones.style.setProperty('--half',(zones.clientWidth*.375)+'px')};
+const zro=new ResizeObserver(()=>{sizeBus();moveInd()});
+zro.observe(zones);zro.observe(document.querySelector('.tabs'));
+
+const show=(id,scroll)=>{
+ if(!ids.includes(id))id=ids[0];
+ if(id===cur)return;
+ cur=id;
+ pages.forEach(p=>{const on=p.dataset.id===id;p.hidden=!on;p.classList.remove('in');if(on){void p.offsetWidth;p.classList.add('in')}});
+ tabs.forEach(t=>{const on=t.dataset.id===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1});
+ moveInd();
+ if(id==='projet'){sizeBus();counters(pages[0])}
+ if(scroll){const top=anchor.getBoundingClientRect().top+window.scrollY;if(window.scrollY>top||scroll==='force')window.scrollTo({top,behavior:reduce?'auto':'smooth'})}
+};
+const go=id=>{show(id,'force');try{history.replaceState(null,'','#'+id)}catch(e){}};
+
+tabs.forEach(t=>t.addEventListener('click',()=>go(t.dataset.id)));
+document.querySelector('.tabs').addEventListener('keydown',e=>{
+ const k=tabs.findIndex(t=>t.dataset.id===cur);let n=null;
+ if(e.key==='ArrowRight')n=(k+1)%tabs.length;else if(e.key==='ArrowLeft')n=(k-1+tabs.length)%tabs.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=tabs.length-1;
+ if(n!==null){e.preventDefault();go(tabs[n].dataset.id);tabs[n].focus()}
+});
+const main=document.getElementById('pages');
+main.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
+
+let sx=0,sy=0,st=0;
+main.addEventListener('touchstart',e=>{const t=e.touches[0];sx=t.clientX;sy=t.clientY;st=Date.now()},{passive:true});
+main.addEventListener('touchend',e=>{
+ const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
+ if(Date.now()-st>700||Math.abs(dx)<70||Math.abs(dx)<Math.abs(dy)*1.6)return;
+ const k=ids.indexOf(cur),n=dx<0?k+1:k-1;
+ if(n>=0&&n<ids.length)go(ids[n]);
+},{passive:true});
+
+window.addEventListener('hashchange',()=>show(location.hash.slice(1),true));
+show(location.hash.slice(1),false);
+window.addEventListener('load',moveInd);
+if(document.fonts)document.fonts.ready.then(moveInd);
+}
+</script>
+</body>
+</html>
